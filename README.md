@@ -16,6 +16,7 @@ Win-CodexBar is a Windows tray app that shows how much of your AI coding-tool qu
 </table>
 
 ## Install
+> This repository is a fork of [nesszer/Win-CodexBar](https://github.com/nesszer/Win-CodexBar). Until this fork publishes its own release builds, the install options below (winget package and GitHub Releases downloads) point to the upstream builds.
 
 Install with the Windows Package Manager:
 
